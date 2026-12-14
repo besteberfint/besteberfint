@@ -2,7 +2,7 @@
 
 ### Computer Engineering | Backend-Oriented Software Development
 
-I'm a Computer Engineering graduate with a focus on backend-oriented software development. My formal graduation process is currently pending.
+I'm a Computer Engineering graduate with a focus on backend-oriented software development.
 
 I have hands-on project experience with C#, ASP.NET Core, Java, SQL, and REST APIs, along with frontend and desktop application development using React, TypeScript, and Electron.
 
